@@ -1,3 +1,5 @@
+> **Moved:** this project now lives in [agent-guard](https://github.com/yksanjo/agent-guard) as [`agent_guard.memory_scan`](https://github.com/yksanjo/agent-guard/blob/main/docs/memory_scan.md), with its full history. This repo is archived.
+
 # agent-memory-scan
 
 Offline scanner for poisoning patterns in durable agent memory.
